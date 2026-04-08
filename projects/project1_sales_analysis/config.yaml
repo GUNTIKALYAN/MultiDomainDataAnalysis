@@ -1,0 +1,27 @@
+project_name: supermarket_sales_analysis
+
+data:
+  input_path: ../../datasets/supermarket_sales.csv
+  output_path: outputs/cleaned_data.csv
+
+reports:
+  pdf_path: ../../reports/project1_sales_report.pdf
+
+visualizations:
+  save_path: ../../visualizations/project1/
+
+features:
+  create_time_features: true
+  create_spending_category: true
+  create_rating_category: true
+
+analysis:
+  target_column: Total
+  groupby_columns:
+    - Product_Line
+    - City
+    - Payment
+    - Customer_Type
+
+logging:
+  log_file: logs/run.log

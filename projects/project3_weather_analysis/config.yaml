@@ -1,0 +1,30 @@
+project:
+  name: Weather Data Analysis
+  version: 1.0
+  author: Kalyan
+
+data:
+  input_path: ../../datasets/weather_data.csv
+  output_path: outputs/
+  visualization_path: ../../visualizations/project3/
+  report_path: ../../reports/project3_weather_report.pdf
+
+features:
+  create_temp_category: true
+  create_weather_score: true
+  create_rain_flag: true
+  create_day_type: true
+
+analysis:
+  city_analysis: true
+  time_series: true
+  correlation: true
+  severity_analysis: true
+
+visualizations:
+  save_plots: true
+  format: png
+
+logging:
+  log_file: logs/pipeline.log
+  level: INFO

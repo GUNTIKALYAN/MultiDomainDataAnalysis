@@ -1,0 +1,22 @@
+project:
+  name: "Supermarket Sales Analysis"
+  version: "1.0"
+
+data:
+  input_path: "../../datasets/supermarket_sales.csv"
+  output_path: "outputs/"
+
+visualization:
+  save_path: "../../visualizations/project1/"
+
+report:
+  pdf_path: "../../reports/project1_sales_report.pdf"
+
+features:
+  enable_feature_engineering: true
+  handle_missing: true
+  handle_outliers: true
+
+logging:
+  log_file: "logs/run.log"
+  level: "INFO"

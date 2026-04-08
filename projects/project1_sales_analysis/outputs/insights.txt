@@ -1,0 +1,35 @@
+
+KEY INSIGHTS:
+
+1. The highest revenue-generating product line is Health & Beauty, contributing approximately ₹96970.32.
+
+2. The best performing day is Thursday, indicating peak customer activity.
+
+3. The most active shopping period is Afternoon, suggesting strong time-based demand.
+
+4. Customers prefer using Ewallet as their payment method.
+
+5. The city generating the highest revenue is Yangon.
+
+6. Revenue contribution between customer types is nearly balanced, indicating equal importance of both segments.
+
+7. Spending behavior across genders is relatively similar with slight variation.
+
+
+
+BUSINESS RECOMMENDATIONS:
+
+1. Increase inventory and promotions for top-performing product lines to maximize revenue.
+
+2. Focus marketing campaigns around peak days and time periods to boost sales further.
+
+3. Introduce targeted offers during low-performing days (e.g., weekends if applicable).
+
+4. Promote digital payment methods to enhance customer convenience and increase transaction efficiency.
+
+5. Strengthen operations in top-performing cities while improving strategies in lower-performing locations.
+
+6. Implement loyalty programs to convert normal customers into members.
+
+7. Improve customer experience for lower-rated product lines to increase satisfaction.
+

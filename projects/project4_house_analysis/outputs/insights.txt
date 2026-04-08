@@ -1,0 +1,35 @@
+
+KEY INSIGHTS:
+
+1. Area is the strongest driver of house prices, indicating that larger properties significantly increase value.
+
+2. City Center is the most expensive location, showing strong location-based pricing influence.
+
+3. Apartment properties tend to be priced higher, suggesting buyer preference for certain property types.
+
+4. Price per area varies across locations, with City Center offering the highest value per unit space.
+
+5. Luxury properties typically have larger areas, more rooms, and better features, confirming premium pricing patterns.
+
+6. Age of property shows weaker influence, indicating that newer homes are not always significantly more expensive.
+
+7. Bedrooms and bathrooms contribute to price but are less influential than total area.
+
+
+
+REAL ESTATE RECOMMENDATIONS:
+
+1. Focus on increasing usable area in property development to maximize pricing potential.
+
+2. Invest in high-demand locations to achieve better returns.
+
+3. Promote premium property types (e.g., villas) to target high-income buyers.
+
+4. Optimize pricing strategies using price-per-area insights rather than absolute price.
+
+5. Renovate older properties strategically instead of assuming age reduces value significantly.
+
+6. Design properties with optimal room distribution rather than simply increasing room count.
+
+7. Provide value-based pricing transparency to attract informed buyers.
+

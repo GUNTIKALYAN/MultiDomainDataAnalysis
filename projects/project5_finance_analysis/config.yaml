@@ -1,0 +1,27 @@
+project:
+  name: finance_market_analysis
+  version: 1.0
+
+data:
+  input_path: ../../datasets/stock_data.csv
+  output_path: outputs/
+
+processing:
+  handle_missing: drop
+  sort_by: Date
+
+features:
+  moving_average:
+    short_window: 7
+    long_window: 30
+  volatility_window: 7
+
+visualization:
+  save_path: ../../visualizations/project5/
+
+report:
+  output_pdf: ../../reports/project5_finance_report.pdf
+
+logging:
+  log_file: logs/run.log
+  level: INFO
